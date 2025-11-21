@@ -1,0 +1,84 @@
+<?xml version="1.0"?>
+<rdf:RDF xml:base="http://www.semanticweb.org/durango/ontologies/2025/10/halifax_dt/"
+ xmlns:owl="http://www.w3.org/2002/07/owl#"
+ xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+ xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+ xmlns:halifax_dt="http://www.semanticweb.org/durango/ontologies/2025/10/halifax_dt#">
+
+<owl:Ontology rdf:about="http://www.semanticweb.org/durango/ontologies/2025/10/halifax_dt"/>
+
+<!-- Individuals generated -->
+
+<!-- address2 -->
+<owl:NamedIndividual rdf:about="http://www.semanticweb.org/durango/ontologies/2025/10/halifax_dt#address2">
+    <rdf:type rdf:resource="http://www.semanticweb.org/durango/ontologies/2025/10/halifax_dt#Civic_Address"/>
+    <halifax_dt:hasCivicID rdf:datatype="http://www.w3.org/2001/XMLSchema#long">15906</halifax_dt:hasCivicID>
+    <halifax_dt:hasCivicNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">89</halifax_dt:hasCivicNumber>
+    <halifax_dt:hasCommunityName>HALIFAX</halifax_dt:hasCommunityName>
+    <halifax_dt:hasDistrict rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">10</halifax_dt:hasDistrict>
+    <halifax_dt:hasPID rdf:datatype="http://www.w3.org/2001/XMLSchema#long">322065</halifax_dt:hasPID>
+    <halifax_dt:hasStreetName>GORDON</halifax_dt:hasStreetName>
+    <halifax_dt:hasStreetType>AVE</halifax_dt:hasStreetType>
+</owl:NamedIndividual>
+
+<!-- buildingBL10_2 -->
+<owl:NamedIndividual rdf:about="http://www.semanticweb.org/durango/ontologies/2025/10/halifax_dt#buildingBL10_2">
+    <rdf:type rdf:resource="http://www.semanticweb.org/durango/ontologies/2025/10/halifax_dt#Building"/>
+    <halifax_dt:hasBuildingClassification>Institutional</halifax_dt:hasBuildingClassification>
+    <halifax_dt:hasBuildingID>BL10</halifax_dt:hasBuildingID>
+    <halifax_dt:hasBuildingUse>DAYCARE@en</halifax_dt:hasBuildingUse>
+    <halifax_dt:isAtCivicAddress rdf:resource="http://www.semanticweb.org/durango/ontologies/2025/10/halifax_dt#address2"/>
+</owl:NamedIndividual>
+
+<!-- address3 -->
+<owl:NamedIndividual rdf:about="http://www.semanticweb.org/durango/ontologies/2025/10/halifax_dt#address3">
+    <rdf:type rdf:resource="http://www.semanticweb.org/durango/ontologies/2025/10/halifax_dt#Civic_Address"/>
+    <halifax_dt:hasCivicID rdf:datatype="http://www.w3.org/2001/XMLSchema#long">104912</halifax_dt:hasCivicID>
+    <halifax_dt:hasCivicNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">24</halifax_dt:hasCivicNumber>
+    <halifax_dt:hasCommunityName>EAST PRESTON</halifax_dt:hasCommunityName>
+    <halifax_dt:hasDistrict rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</halifax_dt:hasDistrict>
+    <halifax_dt:hasPID rdf:datatype="http://www.w3.org/2001/XMLSchema#long">40188807</halifax_dt:hasPID>
+    <halifax_dt:hasStreetName>BROOKS</halifax_dt:hasStreetName>
+    <halifax_dt:hasStreetType>DR</halifax_dt:hasStreetType>
+</owl:NamedIndividual>
+
+<!-- buildingBL100_3 -->
+<owl:NamedIndividual rdf:about="http://www.semanticweb.org/durango/ontologies/2025/10/halifax_dt#buildingBL100_3">
+    <rdf:type rdf:resource="http://www.semanticweb.org/durango/ontologies/2025/10/halifax_dt#Building"/>
+    <halifax_dt:hasBuildingClassification>Institutional</halifax_dt:hasBuildingClassification>
+    <halifax_dt:hasBuildingID>BL100</halifax_dt:hasBuildingID>
+    <halifax_dt:hasBuildingUse>DAYCARE@en</halifax_dt:hasBuildingUse>
+    <halifax_dt:isAtCivicAddress rdf:resource="http://www.semanticweb.org/durango/ontologies/2025/10/halifax_dt#address3"/>
+</owl:NamedIndividual>
+
+<!-- buildingBL100_4 -->
+<owl:NamedIndividual rdf:about="http://www.semanticweb.org/durango/ontologies/2025/10/halifax_dt#buildingBL100_4">
+    <rdf:type rdf:resource="http://www.semanticweb.org/durango/ontologies/2025/10/halifax_dt#Building"/>
+    <halifax_dt:hasBuildingClassification>Recreation/Culture and Entertainment</halifax_dt:hasBuildingClassification>
+    <halifax_dt:hasBuildingID>BL100</halifax_dt:hasBuildingID>
+    <halifax_dt:hasBuildingUse>RECREATION FACILITY@en</halifax_dt:hasBuildingUse>
+    <halifax_dt:isAtCivicAddress rdf:resource="http://www.semanticweb.org/durango/ontologies/2025/10/halifax_dt#address3"/>
+</owl:NamedIndividual>
+
+<!-- address5 -->
+<owl:NamedIndividual rdf:about="http://www.semanticweb.org/durango/ontologies/2025/10/halifax_dt#address5">
+    <rdf:type rdf:resource="http://www.semanticweb.org/durango/ontologies/2025/10/halifax_dt#Civic_Address"/>
+    <halifax_dt:hasCivicID rdf:datatype="http://www.w3.org/2001/XMLSchema#long">34878</halifax_dt:hasCivicID>
+    <halifax_dt:hasCivicNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">91</halifax_dt:hasCivicNumber>
+    <halifax_dt:hasCommunityName>MIDDLE SACKVILLE</halifax_dt:hasCommunityName>
+    <halifax_dt:hasDistrict rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">14</halifax_dt:hasDistrict>
+    <halifax_dt:hasPID rdf:datatype="http://www.w3.org/2001/XMLSchema#long">460089</halifax_dt:hasPID>
+    <halifax_dt:hasStreetName>FENERTY</halifax_dt:hasStreetName>
+    <halifax_dt:hasStreetType>RD</halifax_dt:hasStreetType>
+</owl:NamedIndividual>
+
+<!-- buildingBL1000_5 -->
+<owl:NamedIndividual rdf:about="http://www.semanticweb.org/durango/ontologies/2025/10/halifax_dt#buildingBL1000_5">
+    <rdf:type rdf:resource="http://www.semanticweb.org/durango/ontologies/2025/10/halifax_dt#Building"/>
+    <halifax_dt:hasBuildingClassification>Residential</halifax_dt:hasBuildingClassification>
+    <halifax_dt:hasBuildingID>BL1000</halifax_dt:hasBuildingID>
+    <halifax_dt:hasBuildingUse>RESIDENTIAL@en</halifax_dt:hasBuildingUse>
+    <halifax_dt:isAtCivicAddress rdf:resource="http://www.semanticweb.org/durango/ontologies/2025/10/halifax_dt#address5"/>
+</owl:NamedIndividual>
+
+</rdf:RDF>

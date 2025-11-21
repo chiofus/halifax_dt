@@ -1,0 +1,210 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/durango/ontologies/2025/10/halifax_dt/"
+     xml:base="http://www.semanticweb.org/durango/ontologies/2025/10/halifax_dt/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:halifax_dt="http://www.semanticweb.org/durango/ontologies/2025/10/halifax_dt#">
+    <owl:Ontology rdf:about="http://www.semanticweb.org/durango/ontologies/2025/10/halifax_dt">
+        <owl:imports rdf:resource="http://www.semanticweb.org/durango/ontologies/2025/10/halifax_dt"/>
+    </owl:Ontology>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/durango/ontologies/2025/10/halifax_dt#isAtCivicAddress -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/durango/ontologies/2025/10/halifax_dt#isAtCivicAddress">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/durango/ontologies/2025/10/halifax_dt#Building"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/durango/ontologies/2025/10/halifax_dt#Civic_Address"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/durango/ontologies/2025/10/halifax_dt#hasBuildingClassification -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/durango/ontologies/2025/10/halifax_dt#hasBuildingClassification">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/durango/ontologies/2025/10/halifax_dt#Building"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/durango/ontologies/2025/10/halifax_dt#hasBuildingID -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/durango/ontologies/2025/10/halifax_dt#hasBuildingID">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/durango/ontologies/2025/10/halifax_dt#Building"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/durango/ontologies/2025/10/halifax_dt#hasBuildingUse -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/durango/ontologies/2025/10/halifax_dt#hasBuildingUse">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/durango/ontologies/2025/10/halifax_dt#Building"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/durango/ontologies/2025/10/halifax_dt#hasCivicID -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/durango/ontologies/2025/10/halifax_dt#hasCivicID">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/durango/ontologies/2025/10/halifax_dt#Civic_Address"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#long"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/durango/ontologies/2025/10/halifax_dt#hasCivicNumber -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/durango/ontologies/2025/10/halifax_dt#hasCivicNumber">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/durango/ontologies/2025/10/halifax_dt#Civic_Address"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/durango/ontologies/2025/10/halifax_dt#hasCommunityName -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/durango/ontologies/2025/10/halifax_dt#hasCommunityName">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/durango/ontologies/2025/10/halifax_dt#Civic_Address"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/durango/ontologies/2025/10/halifax_dt#hasDistrict -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/durango/ontologies/2025/10/halifax_dt#hasDistrict">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/durango/ontologies/2025/10/halifax_dt#Civic_Address"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/durango/ontologies/2025/10/halifax_dt#hasPID -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/durango/ontologies/2025/10/halifax_dt#hasPID">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/durango/ontologies/2025/10/halifax_dt#Civic_Address"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#long"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/durango/ontologies/2025/10/halifax_dt#hasStreetName -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/durango/ontologies/2025/10/halifax_dt#hasStreetName">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/durango/ontologies/2025/10/halifax_dt#Civic_Address"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/durango/ontologies/2025/10/halifax_dt#hasStreetType -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/durango/ontologies/2025/10/halifax_dt#hasStreetType">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/durango/ontologies/2025/10/halifax_dt#Civic_Address"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/durango/ontologies/2025/10/halifax_dt#Building -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/durango/ontologies/2025/10/halifax_dt#Building"/>
+    
+
+
+    <!-- http://www.semanticweb.org/durango/ontologies/2025/10/halifax_dt#Civic_Address -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/durango/ontologies/2025/10/halifax_dt#Civic_Address"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/durango/ontologies/2025/10/halifax_dt#address1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/durango/ontologies/2025/10/halifax_dt#address1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/durango/ontologies/2025/10/halifax_dt#Civic_Address"/>
+        <halifax_dt:hasCivicID rdf:datatype="http://www.w3.org/2001/XMLSchema#long">1578</halifax_dt:hasCivicID>
+        <halifax_dt:hasCivicNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">133</halifax_dt:hasCivicNumber>
+        <halifax_dt:hasCommunityName>HAMMONDS PLAINS</halifax_dt:hasCommunityName>
+        <halifax_dt:hasDistrict rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">14</halifax_dt:hasDistrict>
+        <halifax_dt:hasPID rdf:datatype="http://www.w3.org/2001/XMLSchema#long">457481</halifax_dt:hasPID>
+        <halifax_dt:hasStreetName>DR</halifax_dt:hasStreetName>
+        <halifax_dt:hasStreetName>MICMAC</halifax_dt:hasStreetName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/durango/ontologies/2025/10/halifax_dt#building1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/durango/ontologies/2025/10/halifax_dt#building1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/durango/ontologies/2025/10/halifax_dt#Building"/>
+        <halifax_dt:hasBuildingClassification xml:lang="en">Residential</halifax_dt:hasBuildingClassification>
+        <halifax_dt:hasBuildingID>BL1</halifax_dt:hasBuildingID>
+        <halifax_dt:hasBuildingUse>RESIDENTIAL@en</halifax_dt:hasBuildingUse>
+    </owl:NamedIndividual>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+
